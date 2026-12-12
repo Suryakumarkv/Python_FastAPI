@@ -4,8 +4,8 @@ def sumOfN(n):
     elif(n == 1):
         return 1
     else:
-        sum = sumOfN(n-1) + n
-        return sum
+        return sumOfN(n-1) + n
+        
 
 n = int(input("Enter a number: "))
 result = sumOfN(n)
