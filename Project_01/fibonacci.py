@@ -32,3 +32,6 @@ if __name__ == "__main__":
         print(f"F({n}) = {fibonacci(n)}")
     except ValueError:
         print("Please enter a valid integer.")
+
+
+#For fibonacci series, the sequence starts with 0 and 1, and each subsequent number is the sum of the previous two. The function `fibonacci(n)` computes the nth Fibonacci number using recursion.
