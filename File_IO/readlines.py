@@ -1,5 +1,5 @@
 f = open("file.txt")
 
-lines = f.readlines().splitlines()
+lines = f.readlines()
 
 print(lines)
