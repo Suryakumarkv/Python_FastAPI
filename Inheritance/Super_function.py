@@ -16,4 +16,3 @@ p.greet()
 
 
 
-# with the constructor(--init--)
